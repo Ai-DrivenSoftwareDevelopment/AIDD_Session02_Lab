@@ -19,7 +19,7 @@ Cột "Bằng chứng" chép lệnh đã chạy (trong dấu backtick) và kết
 |---|---|---|---|
 | 0 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 0`: # tests 8, # pass 8, # fail 0. `node todo.js done 9` trả mã 1. `node todo.js list` hiện #1 chưa xong và #2 đã xong | Giữ: add, list và done chạy đúng trong các tình huống đã thử. |
 | 1 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 1`: # tests 12, # pass 12, # fail 0. `node todo.js rename 1 "Đặt phòng họp lớn"` và `node todo.js rename 2 "Gửi lịch demo cho nhóm"` đều trả mã 0. `node todo.js list` giữ #1 [ ] và #2 [x] | Giữ: rename giữ nguyên số và trạng thái của việc. |
-| 2 | ... | ... | ... |
+| 2 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 2`: # tests 19, # pass 19, # fail 0. `node todo.js add "Ngày không tồn tại" --due 2026-02-30` trả mã 1. `node todo.js list` hiện #1 có hạn 2026-12-10 và #2 không có hạn | Giữ: hạn lưu dạng ngày lịch và ngày không hợp lệ bị từ chối. |
 | 3 | ... | ... | ... |
 
 ## 2. Số liệu từng lần
@@ -30,5 +30,5 @@ Ghi ngay khi agent báo xong, trước khi sửa gì.
 |---|---|---|---|---|---|
 | 0 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 0`: # tests 8, # pass 8, # fail 0. `node todo.js done 9` trả mã 1. `node todo.js list` hiện #1 chưa xong và #2 đã xong | Giữ: add, list và done chạy đúng trong các tình huống đã thử. | ... | ... |
 | 1 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 1`: # tests 12, # pass 12, # fail 0. `node todo.js rename 1 "Đặt phòng họp lớn"` và `node todo.js rename 2 "Gửi lịch demo cho nhóm"` đều trả mã 0. `node todo.js list` giữ #1 [ ] và #2 [x] | Giữ: rename giữ nguyên số và trạng thái của việc. | ... | ... |
-| 2 | ... | ... | ... | ... | ... |
+| 2 | Không thấy chỗ hỏng trong các kiểm tra đã chạy | `node ../starter/kiem_thu/chay.js 2`: # tests 19, # pass 19, # fail 0. `node todo.js add "Ngày không tồn tại" --due 2026-02-30` trả mã 1. `node todo.js list` hiện #1 có hạn 2026-12-10 và #2 không có hạn | Giữ: hạn lưu dạng ngày lịch và ngày không hợp lệ bị từ chối. | ... | ... |
 | 3 | ... | ... | ... | ... | ... |
