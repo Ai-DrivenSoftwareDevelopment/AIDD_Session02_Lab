@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const dataFile = path.join(__dirname, 'todos.json');
-const usage = 'Cách dùng: node todo.js add "<tên việc>" [--due YYYY-MM-DD] | list | done <số> | rename <số> "<tên mới>"';
+const usage = 'Cách dùng: node todo.js add "<tên việc>" [--due YYYY-MM-DD] | list | done <số> | rename <số> "<tên mới>" | delete <số>';
 
 class InputError extends Error {}
 
@@ -85,6 +85,14 @@ function main([command, ...args]) {
       task.title = title;
       save(data);
       return `Đã đổi tên #${task.id}: ${task.title}`;
+    }
+    case 'delete': {
+      if (args.length !== 1) throw new InputError('Dùng delete <số>.');
+      const data = load();
+      const task = findTask(data.tasks, args[0]);
+      data.tasks = data.tasks.filter(item => item.id !== task.id);
+      save(data);
+      return `Đã xóa #${task.id}: ${task.title}`;
     }
     default:
       throw new InputError(usage);
